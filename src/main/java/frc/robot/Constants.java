@@ -34,4 +34,13 @@ public final class Constants {
     /** Replaying from a log file. */
     REPLAY
   }
+
+  public final class HookConstants {
+    public static final int hookID = 17;
+    public final class HookPID{
+      public static final double kP = 1;
+      public static final double kI = 0;
+      public static final double kD = 0;
+    }
+  }
 }
